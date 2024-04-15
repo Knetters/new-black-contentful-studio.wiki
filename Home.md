@@ -53,6 +53,10 @@ Contentful Studio en Contentful Experiences zijn beide onderdelen van het Conten
 * Afhankelijkheid van platform: Contentful is een platform-as-a-service (PaaS), dus gebruikers zijn afhankelijk van Contentful voor het hosten en beheren van hun content.
 * Kosten: Contentful is een betaalde service, dus er zijn kosten verbonden aan het gebruik van het platform.
 
+## Beperkingen
+Na de voor en nadelen genoemd te hebben zijn er nog een aantel beperkingen. Dit zijn geen nadelen maar meer onderdelen die je tegenhouden. 
+* Lay-outs: Een van deze obstakels betreft de lay-outs. Het ontbreekt aan een methode om een lay-out te creëren waarbij bijvoorbeeld de header en footer standaard in een sjabloon worden geplaatst, terwijl de pagina's binnen dat sjabloon worden geladen.
+
 ## Conclusie:
 Contentful Studio en Contentful Experiences zijn krachtige tools die teams kunnen helpen om efficiënter te werken en betere digitale content te creëren.
 Of Contentful de juiste keuze is voor jou, hangt af van jouw specifieke behoeften en budget.
