@@ -52,6 +52,7 @@ Contentful Studio en Contentful Experiences zijn beide onderdelen van het Conten
 * Leercurve: Er is een kleine leercurve voor het gebruik van Contentful Studio en Contentful Experiences.
 * Afhankelijkheid van platform: Contentful is een platform-as-a-service (PaaS), dus gebruikers zijn afhankelijk van Contentful voor het hosten en beheren van hun content.
 * Kosten: Contentful is een betaalde service, dus er zijn kosten verbonden aan het gebruik van het platform.
+* Vertalen: Het is op dit moment nog lastig om locales in te stellen binnen contentful studio. Je kan wel linken naar content-model entries die gebruik maken van locales maar dat werkt toch nog een beetje lastig. Hiervoor moet je eerst een apart content-model aanmaken en die linken naar de content van contentful-studio.
 
 ## Beperkingen
 Na de voor en nadelen genoemd te hebben zijn er nog een aantel beperkingen. Dit zijn geen nadelen maar meer onderdelen die je tegenhouden. 
