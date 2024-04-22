@@ -1,3 +1,6 @@
+Toto:
+* Leg duidelijk uit wat het probleem bij Scotch & Soda momenteel is en waarom contentful studio hier een oplossing voor is.
+
 # Contentful Studio en Contentful Experiences
 
 Contentful Studio is een visuele interface waarmee gebruikers content kunnen creëren, beheren en organiseren. Het biedt een gebruiksvriendelijke omgeving voor het toevoegen en bewerken van tekst, afbeeldingen, video's en andere content. Contentful Studio maakt het ook mogelijk om content te previewen en te publiceren naar verschillende kanalen, zoals websites, apps en social media.
