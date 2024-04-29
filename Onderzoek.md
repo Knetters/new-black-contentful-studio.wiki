@@ -72,6 +72,8 @@ Efficiënte samenwerking: Contentful Studio faciliteert samenwerking tussen team
 ### Snelheid en flexibiliteit
 Door de visuele interface van Contentful Studio kunnen gebruikers snel en flexibel webcontent beheren en aanpassen. Dit stelt Scotch & Soda in staat om snel in te spelen op marktveranderingen en hun online aanwezigheid te verbeteren zonder lange ontwikkelcycli.
 
+Waar ik zelf nog een knelpunt zie is het vertalen van content. Als je de website in meerdere talen wil tonen maak je gebruik van locales in Contentful. Je maakt dan content models waar je de vertaling in zet. Dit staat los van Contentful studio maar je kan de content models wel koppelen aan je componenten. Er is een optie om handmatig je componenten te vullen met content maar dit kan je niet vertalen. Ik heb hier uitgebreid naar gezocht en zelfs met Contentful zelf besproken of dit niet toch mogenlijk was. Het maakt het voor de eindgebruiker van het systeem lastig om vertaalde content toe te voegen aangezien het nog best technisch is. 
+
 Als ontwikkelaars blijven een essentiële rol spelen in het maken en onderhouden van de componenten die gebruikers binnen Contentful Studio gebruiken om websites te bouwen. Contentful Studio biedt echter de tools om dit proces te stroomlijnen en maakt het gemakkelijker voor ontwikkelaars om samen te werken met niet-technische gebruikers zoals die bij Scotch & Soda.
 
 ## Conclusie:
