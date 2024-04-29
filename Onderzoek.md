@@ -61,4 +61,17 @@ Na de voor en nadelen genoemd te hebben zijn er nog een aantel beperkingen. Dit 
 * Lay-outs: Een van deze obstakels betreft de lay-outs. Het ontbreekt aan een methode om een lay-out te creëren waarbij bijvoorbeeld de header en footer standaard in een sjabloon worden geplaatst, terwijl de pagina's binnen dat sjabloon worden geladen.
 * Vertalen: Het is op dit moment nog lastig om locales in te stellen binnen contentful studio. Je kan wel linken naar content-model entries die gebruik maken van locales maar dat werkt toch nog een beetje lastig. Hiervoor moet je eerst een apart content-model aanmaken en die linken naar de content van contentful-studio.
 
+## Wat lost Contentful Studio op?
+### Gemakkelijke aanpassing van content
+Zonder programmeerkennis kunnen gebruikers gemakkelijk aangepaste elementen plaatsen op gewenste posities binnen de website. Dit betekent dat Scotch & Soda snel en eenvoudig hun eigen website kunnen maken zonder afhankelijk te zijn van ontwikkelaars voor kleine aanpassingen.
+
+### Gebruik van contentmodellen voor vertaling
+Hoewel het nodig is om contentmodellen toe te passen voor vertalingen, maakt Contentful Studio dit proces intuïtief. Zodra de contentmodellen zijn ingesteld, kunnen gebruikers eenvoudig hun eigen componenten verslepen naar de gewenste positie, wat resulteert in een efficiënte workflow voor het creëren van meertalige inhoud.
+Efficiënte samenwerking: Contentful Studio faciliteert samenwerking tussen teamleden door middel van samenwerkingstools, waardoor ze gelijktijdig aan content kunnen werken en wijzigingen kunnen volgen in real-time.
+
+### Snelheid en flexibiliteit
+Door de visuele interface van Contentful Studio kunnen gebruikers snel en flexibel webcontent beheren en aanpassen. Dit stelt Scotch & Soda in staat om snel in te spelen op marktveranderingen en hun online aanwezigheid te verbeteren zonder lange ontwikkelcycli.
+
+Als ontwikkelaars blijven een essentiële rol spelen in het maken en onderhouden van de componenten die gebruikers binnen Contentful Studio gebruiken om websites te bouwen. Contentful Studio biedt echter de tools om dit proces te stroomlijnen en maakt het gemakkelijker voor ontwikkelaars om samen te werken met niet-technische gebruikers zoals die bij Scotch & Soda.
+
 ## Conclusie:
