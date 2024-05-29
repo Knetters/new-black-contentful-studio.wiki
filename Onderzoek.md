@@ -73,6 +73,8 @@ Waar ik zelf nog een knelpunt zie is het vertalen van content. Als je de website
 
 Als ontwikkelaars blijven een essentiële rol spelen in het maken en onderhouden van de componenten die gebruikers binnen Contentful Studio gebruiken om websites te bouwen. Contentful Studio biedt echter de tools om dit proces te stroomlijnen en maakt het gemakkelijker voor ontwikkelaars om samen te werken met niet-technische gebruikers zoals die bij Scotch & Soda.
 
+Tot nu toe is de enige en correcte manier dus om je vertalingen in content modellen toe te passen. Wellicht is dit ook een goede manier omdat je dan je vertalingen op één centrale plek hebt staan. Ik zie in waarom dit de meest logische manier is maar voor mensen die alleen binnen Contentful studio willen werken is dit niet de makkelijkste optie.
+
 ## Conclusie
 Contentful Studio en Contentful Experiences bieden een krachtige oplossing voor het creëren, beheren en leveren van digitale content op schaal, waardoor teams in staat zijn om boeiende en gepersonaliseerde webervaringen te creëren die hun doelgroepen aanspreken. Deze tools stellen gebruikers in staat om snel en flexibel content te beheren en aan te passen, zonder afhankelijk te zijn van diepgaande programmeerkennis.
 
